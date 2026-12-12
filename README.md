@@ -207,9 +207,6 @@ For security concerns, please see our [Security Policy](SECURITY.md).
 
 See [CHANGELOG.md](CHANGELOG.md) for release history and updates.
 
-## License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ## Acknowledgments
 
@@ -225,8 +222,3 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - The provider registry currently contains Gemini only.
 - The evaluation endpoint reports measured data only after enough request or labeled evaluation samples exist; this repository does not publish benchmark results.
 
-For bugs or concrete improvements, use the [issue tracker](https://github.com/melbinjp/citerag/issues).
-
----
-
-**Author**: [Melbin J Paulose](https://github.com/melbinjp) ([@melbinjp](https://github.com/melbinjp))
