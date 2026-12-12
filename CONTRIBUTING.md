@@ -1,13 +1,12 @@
-# Contributing to CiteRAG
+# Contributing to Docsy
 
-Thank you for your interest in contributing to CiteRAG! We welcome contributions from the community.
+Thank you for your interest in contributing to Docsy! We welcome contributions from the community.
 
 ## Getting Started
 
 1. Fork the repository
-2. Clone your fork: `git clone https://github.com/YOUR_USERNAME/citerag.git`
+2. Clone your fork: `git clone https://github.com/YOUR_USERNAME/docsy.git`
    - Replace `YOUR_USERNAME` with your GitHub username
-   - Original repo: `https://github.com/melbinjp/citerag.git`
 3. Create a new branch: `git checkout -b feature/your-feature-name`
 4. Make your changes
 5. Test your changes thoroughly
@@ -101,7 +100,7 @@ We welcome feature requests! Please:
 
 ## Questions?
 
-- Open an [issue](https://github.com/melbinjp/citerag/issues) for questions or discussions
+- Open an [issue](https://github.com/farhankha4/docsy/issues) for questions or discussions
 - For security concerns, see [SECURITY.md](SECURITY.md)
 
 ## License

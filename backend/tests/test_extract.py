@@ -15,6 +15,7 @@ Tests cover:
     - Embedded-image OCR failure is handled gracefully (no crash).
 """
 
+import os
 import sys
 import types
 from dataclasses import FrozenInstanceError
@@ -22,7 +23,7 @@ from unittest.mock import MagicMock, patch
 
 import pytest
 
-sys.path.insert(0, r"c:\Workspace_Melbin\fun_websites\ackathon\backend")
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 
 from ingestion.extract import (
     MAX_PAGES,

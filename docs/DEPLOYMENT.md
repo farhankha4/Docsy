@@ -10,8 +10,8 @@ are not packaged or benchmarked in this repository.
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/melbinjp/citerag.git
-cd citerag
+git clone https://github.com/farhankha4/docsy.git
+cd docsy
 
 # 2. Configure environment
 cp .env.example .env
@@ -109,8 +109,8 @@ Add environment variables in the Railway dashboard.
 
 1. Create a new Web Service
 2. Connect your GitHub repository
-3. Set build command: `docker build -t citerag ./backend`
-4. Set start command: `docker run -p 7860:7860 citerag`
+3. Set build command: `docker build -t docsy ./backend`
+4. Set start command: `docker run -p 7860:7860 docsy`
 5. Add environment variables
 
 ### DigitalOcean App Platform

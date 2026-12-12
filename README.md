@@ -1,4 +1,4 @@
-# CiteRAG
+# Docsy
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
@@ -8,13 +8,13 @@
 
 A working Retrieval-Augmented Generation application for question answering over PDF documents. The answer prompt is constrained to retrieved passages, and responses include page-level source citations.
 
-![CiteRAG — upload PDFs, then query with page-level citations. The ingestion pipeline runs PDF → chunking → dense+sparse embedding → Qdrant vector store.](docs/images/citerag-ui.png)
+![Docsy — upload PDFs, then query with page-level citations. The ingestion pipeline runs PDF → chunking → dense+sparse embedding → Qdrant vector store.](docs/images/docsy-ui.png)
 
 **[Documentation](docs/) • [API Reference](docs/API.md) • [Deployment Guide](docs/DEPLOYMENT.md) • [Architecture](docs/ARCHITECTURE.md)**
 
 ## Overview
 
-CiteRAG ingests PDF documents into a persistent vector store, then serves natural-language queries through hybrid dense + sparse retrieval followed by answer generation. The API returns the retrieved chunks and structured source citations so answers can be checked against the original pages.
+Docsy ingests PDF documents into a persistent vector store, then serves natural-language queries through hybrid dense + sparse retrieval followed by answer generation. The API returns the retrieved chunks and structured source citations so answers can be checked against the original pages.
 
 Embedding, retrieval, and the default embedded vector store run locally on CPU. Answer generation currently uses the Google Gemini provider and therefore requires a Google API key.
 
@@ -76,8 +76,8 @@ Query → validation → bge-m3 embedding → Qdrant hybrid search (dense prefet
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/melbinjp/citerag.git
-cd citerag
+git clone https://github.com/farhankha4/docsy.git
+cd docsy
 ```
 
 ### 2. Create an environment file

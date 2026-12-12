@@ -2,9 +2,9 @@
 
 ## General
 
-### What is CiteRAG?
+### What is Docsy?
 
-CiteRAG is a Retrieval-Augmented Generation (RAG) system that allows you to chat with your PDF documents. It provides answers grounded in the documents with page-level citations, so you can verify every claim.
+Docsy is a Retrieval-Augmented Generation (RAG) system that allows you to chat with your PDF documents. It provides answers grounded in the documents with page-level citations, so you can verify every claim.
 
 ### How is this different from other RAG systems?
 
@@ -267,7 +267,7 @@ See [SECURITY.md](../SECURITY.md) for details.
 
 ### Can I use this commercially?
 
-Yes! CiteRAG is MIT Licensed, which allows:
+Yes! Docsy is MIT Licensed, which allows:
 - Commercial use
 - Modification
 - Distribution
@@ -290,4 +290,4 @@ Always review licenses before deploying to production.
 ## Still have questions?
 
 - 📖 Check the [Documentation](.)
-- 🐛 [Open an issue](https://github.com/melbinjp/citerag/issues)
+- 🐛 [Open an issue](https://github.com/farhankha4/docsy/issues)

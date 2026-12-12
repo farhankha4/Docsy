@@ -1,6 +1,6 @@
-# CiteRAG Documentation
+# Docsy Documentation
 
-Welcome to the CiteRAG documentation! This directory contains comprehensive guides for using, deploying, and contributing to CiteRAG.
+Welcome to the Docsy documentation! This directory contains comprehensive guides for using, deploying, and contributing to Docsy.
 
 ## 📚 Documentation Index
 
@@ -10,7 +10,7 @@ Welcome to the CiteRAG documentation! This directory contains comprehensive guid
 
 ### For Users
 - **[API Reference](API.md)** - REST API documentation with examples
-- **[Deployment Guide](DEPLOYMENT.md)** - Deploy CiteRAG on various platforms
+- **[Deployment Guide](DEPLOYMENT.md)** - Deploy Docsy on various platforms
 
 ### For Developers
 - **[Architecture](ARCHITECTURE.md)** - System design and technical decisions
@@ -25,17 +25,17 @@ Welcome to the CiteRAG documentation! This directory contains comprehensive guid
 
 ### I want to...
 
-**Use CiteRAG**
+**Use Docsy**
 1. Start with the [Main README](../README.md) for setup instructions
 2. Check the [FAQ](FAQ.md) if you encounter issues
 3. Reference the [API docs](API.md) for programmatic usage
 
-**Deploy CiteRAG**
+**Deploy Docsy**
 1. Read the [Deployment Guide](DEPLOYMENT.md)
 2. Review [Security Policy](../SECURITY.md) for production best practices
 3. Check [FAQ - Troubleshooting](FAQ.md#troubleshooting)
 
-**Contribute to CiteRAG**
+**Contribute to Docsy**
 1. Read the [Contributing Guide](../CONTRIBUTING.md)
 2. Understand the [Architecture](ARCHITECTURE.md)
 3. Follow the code standards and PR guidelines
@@ -96,13 +96,13 @@ Can't find what you're looking for?
 
 1. **Search the docs** - Use Ctrl+F or search GitHub
 2. **Check the FAQ** - [FAQ.md](FAQ.md) covers common issues
-3. **Open an issue** - [GitHub Issues](https://github.com/melbinjp/citerag/issues)
+3. **Open an issue** - [GitHub Issues](https://github.com/farhankha4/docsy/issues)
 
 ## 🤝 Improving the Docs
 
 Found a typo or want to improve the documentation?
 
-1. Documentation issues are tracked in [GitHub Issues](https://github.com/melbinjp/citerag/issues)
+1. Documentation issues are tracked in [GitHub Issues](https://github.com/farhankha4/docsy/issues)
 2. Submit documentation PRs following the [Contributing Guide](../CONTRIBUTING.md)
 3. All contributions are welcome!
 

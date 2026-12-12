@@ -35,7 +35,7 @@ async function runWithConcurrency(items, limit, worker) {
 }
 
 /**
- * Unified, professional, emoji-free CiteRAG application.
+ * Unified, professional, emoji-free Docsy application.
  * Splits the screen into a document management sidebar and an interactive chat pane.
  */
 function App() {
@@ -272,7 +272,7 @@ function App() {
       <header className="header">
         <div className="header-content">
           <div>
-            <h1>CiteRAG</h1>
+            <h1>Docsy</h1>
             <p>Unified Multi-Document QA Engine</p>
           </div>
           <div className="header-controls">

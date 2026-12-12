@@ -1,6 +1,6 @@
 # Architecture Overview
 
-CiteRAG is a Retrieval-Augmented Generation (RAG) system designed for question answering over PDF documents with verifiable, page-level citations.
+Docsy is a Retrieval-Augmented Generation (RAG) system designed for question answering over PDF documents with verifiable, page-level citations.
 
 ## High-Level Architecture
 

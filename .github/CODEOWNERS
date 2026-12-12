@@ -1,23 +1,23 @@
-# Code owners for CiteRAG
+# Code owners for Docsy
 # These users will be automatically requested for review when someone opens a PR
 
 # Global owners (all files)
-* @melbinjp
+* @farhankha4
 
 # Backend code
-/backend/ @melbinjp
+/backend/ @farhankha4
 
 # Frontend code
-/frontend/ @melbinjp
+/frontend/ @farhankha4
 
 # Documentation
-/docs/ @melbinjp
-*.md @melbinjp
+/docs/ @farhankha4
+*.md @farhankha4
 
 # CI/CD
-/.github/ @melbinjp
+/.github/ @farhankha4
 
 # Infrastructure
-docker-compose.yml @melbinjp
-/backend/Dockerfile @melbinjp
-/frontend/Dockerfile @melbinjp
+docker-compose.yml @farhankha4
+/backend/Dockerfile @farhankha4
+/frontend/Dockerfile @farhankha4

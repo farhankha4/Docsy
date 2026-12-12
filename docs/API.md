@@ -1,6 +1,6 @@
 # API Reference
 
-CiteRAG exposes a REST API for document ingestion, conversation management, and querying.
+Docsy exposes a REST API for document ingestion, conversation management, and querying.
 
 **Base URL**: `http://localhost:7860`
 

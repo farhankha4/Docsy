@@ -75,6 +75,6 @@ jobs:
         with:
           context: ./backend
           push: false
-          tags: citerag-backend:test
+          tags: docsy-backend:test
           cache-from: type=gha
           cache-to: type=gha,mode=max

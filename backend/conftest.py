@@ -2,7 +2,7 @@
 
 Adds two paths to sys.path so that all test imports resolve correctly:
 
-  1. The workspace root (ackathon/) — allows ``from backend.ingestion.xxx``
+  1. The repository root — allows ``from backend.ingestion.xxx``
      style imports used by test_clean.py, test_language.py, and
      tests/ingestion/test_error_log.py.
 
